@@ -1,7 +1,9 @@
 # Inventaris Lab
 
 **Nama  : Yogi Eka Febrian**
+
 **NIM   : L0125071**
+
 **Kelas : C**
 
 Inventaris Lab adalah aplikasi desktop Java Swing untuk mencatat peralatan laboratorium komputer. Setiap barang memiliki kode unik, nama, lokasi penyimpanan, dan jumlah unit. Tabel dapat diurutkan dengan mengeklik judul kolom atau disaring berdasarkan kode, nama, dan lokasi melalui kolom **Cari**.
